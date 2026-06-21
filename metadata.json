@@ -1,0 +1,6 @@
+{
+  "name": "VideoShare",
+  "description": "A lightweight, simple, distraction-free video catalog platform optimized for mobile and desktop screens.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
